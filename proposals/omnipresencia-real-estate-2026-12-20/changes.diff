@@ -1,0 +1,574 @@
+--- live.html	2026-12-20 23:53:51.801867807 +0000
++++ new.html	2026-12-21 00:02:58.613802049 +0000
+@@ -3,24 +3,24 @@
+ <head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+-<title>Omnipresencia: Paquetes de Marketing Digital | JegoDigital</title>
+-<meta name="description" content="Paquetes de marketing digital en uno: sitio web, SEO, Google Maps, 1 artículo, 1 post y 1 reel al día. Garantía de resultados en 90 días.">
++<title>Omnipresencia para Inmobiliarias: SEO, Google Maps y Redes | JegoDigital</title>
++<meta name="description" content="SEO completo, Google Maps, redes y visibilidad en ChatGPT para inmobiliarias en México. 20 búsquedas en la primera página de Google en 90 días o seguimos gratis.">
+ <link rel="canonical" href="https://jegodigital.com/omnipresencia">
+ <meta name="robots" content="index, follow, max-image-preview:large">
+-<meta property="og:title" content="Omnipresencia: Paquetes de Marketing Digital | JegoDigital">
+-<meta property="og:description" content="Si no te encuentran en Google, no existes. Sitio web, SEO, Google Maps y contenido diario, con garantía de resultados en 90 días.">
++<meta property="og:title" content="Omnipresencia para Inmobiliarias | JegoDigital">
++<meta property="og:description" content="SEO completo, Google Maps, redes y ChatGPT para tu inmobiliaria. 20 búsquedas en la primera página de Google en 90 días o seguimos gratis.">
+ <meta property="og:type" content="website">
+ <meta property="og:url" content="https://jegodigital.com/omnipresencia">
+ <meta property="og:image" content="https://jegodigital.com/img/omnipresencia/og-omnipresencia-v2.jpg">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+-<meta property="og:image:alt" content="Un negocio aparece primero en Google, Google Maps y ChatGPT">
++<meta property="og:image:alt" content="Una inmobiliaria aparece en Google, Google Maps y ChatGPT">
+ <meta property="og:locale" content="es_MX">
+ <meta property="og:site_name" content="JegoDigital">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:site" content="@jegodigital">
+-<meta name="twitter:title" content="Omnipresencia: Paquetes de Marketing Digital | JegoDigital">
+-<meta name="twitter:description" content="Si no te encuentran en Google, no existes. Sitio web, SEO, Google Maps y contenido diario, con garantía de resultados en 90 días.">
++<meta name="twitter:title" content="Omnipresencia para Inmobiliarias | JegoDigital">
++<meta name="twitter:description" content="SEO completo, Google Maps, redes y ChatGPT para tu inmobiliaria. 20 búsquedas en la primera página de Google en 90 días o seguimos gratis.">
+ <meta name="twitter:image" content="https://jegodigital.com/img/omnipresencia/og-omnipresencia-v2.jpg">
+ <meta name="theme-color" content="#0a0e1f">
+ <link rel="icon" href="/favicon.ico">
+@@ -53,11 +53,11 @@
+  ],
+  "audience": {
+   "@type": "BusinessAudience",
+-  "audienceType": "Negocios locales y de servicios de cualquier industria"
++  "audienceType": "Inmobiliarias, brokers y desarrolladoras inmobiliarias"
+  },
+  "url": "https://jegodigital.com/omnipresencia",
+  "image": "https://jegodigital.com/img/omnipresencia/og-omnipresencia-v2.jpg",
+- "description": "Plan mensual único de marketing digital para cualquier negocio: sitio web nuevo, rehecho u optimizado, 30 artículos de blog, 30 posts y 30 reels al mes, cuentas de redes creadas si no existen, Google Maps optimizado cada semana, visibilidad en ChatGPT, Gemini y Perplexity, 15 enlaces al mes de sitios reales, estrategia con Semrush y reporte mensual. Instalación $0 con compromiso de 3 meses. Garantía de 90 días: 20 búsquedas en la primera página de Google, +500 seguidores orgánicos y más vistas en Google Maps, o el trabajo sigue sin costo hasta lograrlo.",
++ "description": "Plan mensual único de marketing digital para inmobiliarias, brokers y desarrolladoras: sitio web nuevo, rehecho u optimizado, 30 artículos de blog, 30 posts y 30 reels al mes, cuentas de redes creadas si no existen, Google Maps optimizado cada semana, visibilidad en ChatGPT, Gemini y Perplexity, 15 enlaces al mes de sitios reales, estrategia con Semrush y reporte mensual. Instalación $0 con compromiso de 3 meses. Garantía de 90 días: 20 búsquedas en la primera página de Google, +500 seguidores orgánicos y más vistas en Google Maps, o el trabajo sigue sin costo hasta lograrlo.",
+  "offers": [
+   {
+    "@type": "Offer",
+@@ -71,7 +71,7 @@
+     "name": "MX"
+    },
+    "url": "https://jegodigital.com/omnipresencia#precio",
+-   "description": "Precio mensual para negocios en México. sitio web nuevo, rehecho u optimizado, 30 artículos de blog, 30 posts y 30 reels al mes, cuentas de redes creadas si no existen, Google Maps optimizado cada semana, visibilidad en ChatGPT, Gemini y Perplexity, 15 enlaces al mes de sitios reales, estrategia con Semrush y reporte mensual. Instalación $0 con compromiso de 3 meses. Garantía de 90 días: 20 búsquedas en la primera página de Google, +500 seguidores orgánicos y más vistas en Google Maps, o el trabajo sigue sin costo hasta lograrlo."
++   "description": "Precio mensual para inmobiliarias en México. sitio web nuevo, rehecho u optimizado, 30 artículos de blog, 30 posts y 30 reels al mes, cuentas de redes creadas si no existen, Google Maps optimizado cada semana, visibilidad en ChatGPT, Gemini y Perplexity, 15 enlaces al mes de sitios reales, estrategia con Semrush y reporte mensual. Instalación $0 con compromiso de 3 meses. Garantía de 90 días: 20 búsquedas en la primera página de Google, +500 seguidores orgánicos y más vistas en Google Maps, o el trabajo sigue sin costo hasta lograrlo."
+   },
+   {
+    "@type": "Offer",
+@@ -81,7 +81,7 @@
+    "priceValidUntil": "2027-01-31",
+    "priceSpecification": [{"@type": "UnitPriceSpecification", "price": "990", "priceCurrency": "USD", "unitText": "MES"}, {"@type": "UnitPriceSpecification", "priceType": "https://schema.org/ListPrice", "price": "1490", "priceCurrency": "USD", "unitText": "MES"}],
+    "url": "https://jegodigital.com/omnipresencia#precio",
+-   "description": "Precio mensual para negocios fuera de México. sitio web nuevo, rehecho u optimizado, 30 artículos de blog, 30 posts y 30 reels al mes, cuentas de redes creadas si no existen, Google Maps optimizado cada semana, visibilidad en ChatGPT, Gemini y Perplexity, 15 enlaces al mes de sitios reales, estrategia con Semrush y reporte mensual. Instalación $0 con compromiso de 3 meses. Garantía de 90 días: 20 búsquedas en la primera página de Google, +500 seguidores orgánicos y más vistas en Google Maps, o el trabajo sigue sin costo hasta lograrlo."
++   "description": "Precio mensual para inmobiliarias fuera de México. sitio web nuevo, rehecho u optimizado, 30 artículos de blog, 30 posts y 30 reels al mes, cuentas de redes creadas si no existen, Google Maps optimizado cada semana, visibilidad en ChatGPT, Gemini y Perplexity, 15 enlaces al mes de sitios reales, estrategia con Semrush y reporte mensual. Instalación $0 con compromiso de 3 meses. Garantía de 90 días: 20 búsquedas en la primera página de Google, +500 seguidores orgánicos y más vistas en Google Maps, o el trabajo sigue sin costo hasta lograrlo."
+   }
+  ]
+ }</script>
+@@ -118,15 +118,15 @@
+    "name": "¿Es un pago único o mensual?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+-    "text": "Mensual. Si empiezas antes del 31 de enero de 2027, pagas el precio de lanzamiento: $15,900 MXN cada mes en lugar de $24,900 (US$990 en lugar de US$1,490 si tu negocio está fuera de México). La instalación cuesta $0 con un mínimo de 3 meses; después sigues mes a mes."
++    "text": "Mensual. Si empiezas antes del 31 de enero de 2027, pagas el precio de lanzamiento: $15,900 MXN cada mes en lugar de $24,900 (US$990 en lugar de US$1,490 si tu inmobiliaria está fuera de México). La instalación cuesta $0 con un mínimo de 3 meses; después sigues mes a mes."
+    }
+   },
+   {
+    "@type": "Question",
+-   "name": "¿Sirve para mi negocio aunque no sea inmobiliaria?",
++   "name": "¿Sirve si soy broker independiente o desarrolladora?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+-    "text": "Sí. Es para cualquier negocio que la gente busca en Google: restaurantes, clínicas, despachos, hoteles, tours, talleres, tiendas, gimnasios, escuelas e inmobiliarias. Adaptamos todo a tu industria y a tu ciudad."
++    "text": "Sí. Omnipresencia es solo para el sector inmobiliario: inmobiliarias, brokers independientes y desarrolladoras. Adaptamos los artículos, la ficha de Google Maps y el contenido a tus zonas, tus tipos de propiedad y tus compradores."
+    }
+   },
+   {
+@@ -142,7 +142,7 @@
+    "name": "¿Tengo que grabar los reels?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+-    "text": "No hace falta saber grabar. Nos mandas fotos y videos cortos de tu negocio desde el celular y nosotros los editamos. Si no tienes material, te decimos exactamente qué grabar en 10 minutos."
++    "text": "No hace falta saber grabar. Nos mandas fotos y videos cortos de tu inmobiliaria desde el celular y nosotros los editamos. Si no tienes material, te decimos exactamente qué grabar en 10 minutos."
+    }
+   },
+   {
+@@ -158,7 +158,7 @@
+    "name": "¿Por qué el precio es distinto fuera de México?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+-    "text": "Es el mismo plan y el mismo trabajo. Para negocios en México cobramos en pesos y con precio local; para negocios en Estados Unidos y otros países, en dólares."
++    "text": "Es el mismo plan y el mismo trabajo. Para inmobiliarias en México cobramos en pesos y con precio local; para inmobiliarias en Estados Unidos y otros países, en dólares."
+    }
+   },
+   {
+@@ -166,7 +166,7 @@
+    "name": "¿Tengo que hacer algo?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+-    "text": "Una llamada de 30 minutos al inicio, mandarnos fotos y videos de tu negocio y aprobar el calendario de cada mes en unos 15 minutos. Lo demás lo hacemos nosotros."
++    "text": "Una llamada de 30 minutos al inicio, mandarnos fotos y videos de tu inmobiliaria y aprobar el calendario de cada mes en unos 15 minutos. Lo demás lo hacemos nosotros."
+    }
+   },
+   {
+@@ -628,6 +628,7 @@
+ })(window, document, "script", "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+ oaiq("init", { pixelId: "TUaknvPuYdKPh7SGS6GsJ6" });
+ </script>
++<style id="omni-re-additions">.hero .kick{display:flex!important;align-items:center;flex-wrap:nowrap}.hero .kick .dot{flex:none}.viz{position:relative}.viz::after{content:"Ejemplo";position:absolute;top:8px;right:10px;z-index:5;font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#64748b;background:rgba(255,255,255,.85);padding:2px 7px;border-radius:999px}.hero h1{font-size:clamp(32px,4vw,52px)!important;line-height:1.06!important}.hero-price{margin:14px 0 4px;font-size:15px;line-height:1.5;color:#e2e8f0}.hero-price b{color:#fbbf24;font-size:18px}.stage-note{position:absolute;bottom:-26px;left:0;right:0;text-align:center;font-size:12px;color:#94a3b8;margin:0}.stage-note{top:-28px!important;bottom:auto!important}@media (min-width:981px){.fc1{left:-60px!important}}@media (max-width:480px){.hero h1{font-size:29px!important;line-height:1.08!important}.hero .lead{font-size:16px!important;line-height:1.45!important}}</style>
+ </head>
+ <body>
+ <script>document.documentElement.className+=' js'</script>
+@@ -669,7 +670,7 @@
+       <a href="#precio">Precio</a>
+       <a href="#preguntas">Preguntas</a>
+     </div>
+-    <a class="btn btn-main btn-sm" href="https://wa.me/529987875321?text=Hola%2C%20quiero%20Omnipresencia%20(vengo%20de%20jegodigital.com%2Fomnipresencia)" target="_blank" rel="noopener"><svg class="fico" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
++    <a class="btn btn-ghost btn-sm" href="https://wa.me/529987875321?text=Hola%2C%20quiero%20Omnipresencia%20(vengo%20de%20jegodigital.com%2Fomnipresencia)" target="_blank" rel="noopener"><svg class="fico" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+   </div>
+ </nav>
+ 
+@@ -678,60 +679,71 @@
+   <div class="aur" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+   <div class="wrap hero-in">
+     <div class="hero-copy">
+-      <h1><span class="kick"><span class="dot"></span>Omnipresencia · <span class="jd-kw">paquetes de marketing digital</span></span>Si no te encuentran en Google, <span class="line2 grad">no existes.</span></h1>
+-      <p class="lead">La mayoría de los negocios no aparece en Google, en Google Maps ni en redes. Nosotros hacemos tu sitio web, tu SEO y tu contenido diario hasta que te encuentren. Con garantía de resultados en 90 días.</p>
++      <h1><span class="kick"><span class="dot"></span><span class="jd-kw">Omnipresencia · solo para inmobiliarias, brokers y desarrolladoras</span></span>Tu inmobiliaria en la primera página de Google para 20 búsquedas de tu zona en 90 días. <span class="line2 grad">O seguimos gratis.</span></h1>
++      <p class="lead">SEO completo, Google Maps, redes y ChatGPT para tu inmobiliaria. Lo hacemos nosotros, cada mes; tú solo apruebas.</p>
++      <p class="hero-price"><b data-mx="$15,900 MXN/mes" data-intl="US$990/mes">$15,900 MXN/mes</b> · instalación $0 · mínimo 3 meses · precio de lanzamiento hasta el 31 de enero</p>
+       <div class="cta-row">
+-        <a class="btn btn-main" href="https://wa.me/529987875321?text=Hola%2C%20quiero%20Omnipresencia%20(vengo%20de%20jegodigital.com%2Fomnipresencia)" target="_blank" rel="noopener"><svg class="fico" aria-hidden="true"><use href="#i-wa"/></svg>Quiero Omnipresencia</a>
+-        <a class="btn btn-ghost" href="#incluye">Ver todo lo que recibes</a>
++        <a class="btn btn-main" data-cal href="https://calendly.com/jegoalexdigital/motor-de-citas?utm_source=jegodigital&amp;utm_medium=web&amp;utm_campaign=omnipresencia_inmobiliarias" target="_blank" rel="noopener">Agenda 15 minutos con Alex</a>
+       </div>
+       <ul class="hero-pts">
+-        <li><svg class="ico" aria-hidden="true"><use href="#o-chk"/></svg>Sitio web nuevo o rehecho</li>
+-        <li><svg class="ico" aria-hidden="true"><use href="#o-chk"/></svg>1 artículo, 1 post y 1 reel al día</li>
+-        <li><svg class="ico" aria-hidden="true"><use href="#o-chk"/></svg>Garantía de 90 días</li>
++        <li><svg class="ico" aria-hidden="true"><use href="#o-chk"/></svg>SEO completo: técnico, 30 artículos, 15 enlaces y posiciones cada semana</li>
++        <li><svg class="ico" aria-hidden="true"><use href="#o-chk"/></svg>Google Maps optimizado cada semana</li>
++        <li><svg class="ico" aria-hidden="true"><use href="#o-chk"/></svg>30 posts y 30 reels al mes en tus redes</li>
++        <li><svg class="ico" aria-hidden="true"><use href="#o-chk"/></svg>Sitio web y visibilidad en ChatGPT</li>
+       </ul>
+     </div>
+ 
+-    <div class="stage" aria-label="Ejemplo: tu negocio aparece primero en Google, en Google Maps y en ChatGPT">
++    <div class="stage" aria-label="Ejemplo ilustrativo: tu inmobiliaria aparece en Google, en Google Maps y en ChatGPT">
+       <div class="phone">
+         <div class="scr">
+           <div class="glogo" aria-hidden="true"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></div>
+-          <div class="gbar"><svg class="ico" aria-hidden="true"><use href="#o-search"/></svg><span id="q">dentista en Cancún</span></div>
++          <div class="gbar"><svg class="ico" aria-hidden="true"><use href="#o-search"/></svg><span id="q">inmobiliaria en Cancún</span></div>
+           <div class="res go" id="res">
+-            <div class="r r-you"><b class="pos">1</b><div><strong>Tu Negocio</strong><span class="st">★★★★★ 4.9 (212)</span><span class="ok">Abierto · responde por WhatsApp</span></div></div>
++            <div class="r r-you"><b class="pos">1</b><div><strong>Tu Inmobiliaria</strong><span class="st">★★★★★ 4.9 (212)</span><span class="ok">Abierto · responde por WhatsApp</span></div></div>
+             <div class="r"><b class="pos">2</b><div><strong>Competidor A</strong><span class="st dim">★★★★☆ 4.1</span></div></div>
+             <div class="r"><b class="pos">3</b><div><strong>Competidor B</strong><span class="st dim">★★★☆☆ 3.8</span></div></div>
+           </div>
+         </div>
+       </div>
+       <div class="fc fc4"><span class="bdg c-soc"><svg class="ico" aria-hidden="true"><use href="#o-soc"/></svg></span><div><small>Instagram · TikTok</small><b>Post y reel del día</b></div></div>
+-      <div class="fc fc1"><span class="bdg c-map"><svg class="ico" aria-hidden="true"><use href="#o-map"/></svg></span><div><small>Google Maps</small><b>#1 en tu zona</b></div></div>
+-      <div class="fc fc2"><span class="bdg c-ai"><svg class="ico" aria-hidden="true"><use href="#o-ai"/></svg></span><div><small>ChatGPT</small><b>«Te recomiendo Tu Negocio»</b></div></div>
++      <div class="fc fc1"><span class="bdg c-map"><svg class="ico" aria-hidden="true"><use href="#o-map"/></svg></span><div><small>Google Maps</small><b>Más visible en tu zona</b></div></div>
++      <div class="fc fc2"><span class="bdg c-ai"><svg class="ico" aria-hidden="true"><use href="#o-ai"/></svg></span><div><small>ChatGPT</small><b>«Te recomiendo Tu Inmobiliaria»</b></div></div>
++      <p class="stage-note">Ejemplo ilustrativo</p>
+       <div class="fc fc3"><span class="bdg c-seo"><svg class="ico" aria-hidden="true"><use href="#o-seo"/></svg></span><div><small>Blog · hoy, 9:00</small><b>Artículo nuevo publicado</b></div></div>
+     </div>
+   </div>
+ </header>
+ 
+-<section class="glance" aria-label="Omnipresencia en 5 segundos">
++<section id="garantia" class="gua">
+   <div class="wrap">
+-    <div class="gl">
+-      <div class="gt c-ai"><p class="q">¿Qué es?</p><p class="a">Tu equipo de marketing completo</p><p class="s">Sitio web, SEO, Google Maps, redes e IA. Lo hacemos nosotros.</p></div>
+-      <div class="gt c-soc"><p class="q">¿Qué recibes?</p><p class="a">1 artículo, 1 post y 1 reel al día</p><p class="s">Más Google Maps cada semana y 15 enlaces al mes.</p></div>
+-      <div class="gt c-rep"><p class="q">¿Cuánto cuesta?</p><p class="a" data-mx="$15,900 MXN al mes" data-intl="US$990 al mes">$15,900 MXN al mes</p><p class="s">Precio de lanzamiento hasta el 31 de enero. Instalación $0.</p></div>
+-      <div class="gt c-map"><p class="q">¿Y si no funciona?</p><p class="a">Garantía de 90 días</p><p class="s">Si no se cumplen las 3 metas, seguimos sin cobrarte.</p></div>
++    <div class="ghead rv">
++      <div class="seal" aria-hidden="true"><div><b>90</b><small>días</small></div></div>
++      <div>
++        <span class="pill">Garantía de resultados</span>
++        <h2>En 90 días lo ves. <span class="grad">O seguimos gratis.</span></h2>
++        <p class="sub">Si a los 90 días no se cumplen las tres metas, seguimos trabajando sin cobrarte hasta que se cumplan. Las medimos contigo desde el día 1:</p>
++      </div>
+     </div>
++    <ol class="goals">
++      <li class="goal rv"><div class="big">20</div><h3>búsquedas en la primera página</h3><p>Búsquedas en las que tu inmobiliaria aparece en la primera página de Google.</p></li>
++      <li class="goal rv"><div class="big">+500</div><h3>seguidores orgánicos reales</h3><p>Sumando tus redes. Nunca comprados.</p></li>
++      <li class="goal rv"><div class="big">Más</div><h3>vistas en Google Maps</h3><p>Más vistas en Google Maps que en tu primer mes.</p></li>
++    </ol>
++    <p class="g2 rv"><span class="bdg c-rep"><svg class="ico" aria-hidden="true"><use href="#o-shield"/></svg></span><span><b>Y si un mes no entregamos,</b> ese mes no lo pagas.</span></p>
+   </div>
+ </section>
+ 
++<!-- PROOF SLOT: add real, re-verified client proof here (screenshots of Search Console / Maps / ChatGPT) only with the client's OK. Nothing unverified. -->
+ <section id="problema" class="pb">
+   <div class="wrap">
+     <div class="center rv">
+       <span class="pill">El problema</span>
+-      <h2>Tus clientes te buscan.<br><span class="grad2">Encuentran a tu competencia.</span></h2>
++      <h2>Tus compradores te buscan.<br><span class="grad2">Encuentran a otra inmobiliaria.</span></h2>
+     </div>
+     <div class="pains">
+-      <div class="pain rv"><span class="bdg c-red"><svg class="ico" aria-hidden="true"><use href="#o-lost"/></svg></span><h3>No sales en Google</h3><p>Tu sitio está en la página 3, o no tienes sitio. Ahí nadie llega.</p></div>
+-      <div class="pain rv"><span class="bdg c-seo"><svg class="ico" aria-hidden="true"><use href="#o-clock"/></svg></span><h3>Tus redes están abandonadas</h3><p>Publicas cuando puedes. El algoritmo no te muestra y nadie te sigue.</p></div>
+-      <div class="pain rv"><span class="bdg c-ai"><svg class="ico" aria-hidden="true"><use href="#o-chat"/></svg></span><h3>La IA recomienda a otro</h3><p>Cuando le preguntan a ChatGPT, nombra al negocio que sí tiene contenido.</p></div>
++      <div class="pain rv"><span class="bdg c-red"><svg class="ico" aria-hidden="true"><use href="#o-lost"/></svg></span><h3>Dependes de portales y anuncios</h3><p>Pagas por cada lead. El día que dejas de pagar, dejan de llegar. En Google no apareces.</p></div>
++      <div class="pain rv"><span class="bdg c-seo"><svg class="ico" aria-hidden="true"><use href="#o-clock"/></svg></span><h3>Tus redes están abandonadas</h3><p>Publicas tus propiedades cuando puedes. El algoritmo no te muestra y nadie te sigue.</p></div>
++      <div class="pain rv"><span class="bdg c-ai"><svg class="ico" aria-hidden="true"><use href="#o-chat"/></svg></span><h3>La IA recomienda a otra inmobiliaria</h3><p>Cuando un comprador le pregunta a ChatGPT, nombra a la inmobiliaria que sí tiene contenido.</p></div>
+     </div>
+     <p class="bridge rv">Hasta las empresas grandes pagan equipos enteros para resolver esto.<b>Nosotros somos ese equipo, por una sola mensualidad.</b></p>
+   </div>
+@@ -760,42 +772,42 @@
+         <div class="chead"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-web"/></svg></span><div><span class="ctag">01 · Sitio web</span><h3>Tu sitio web, nuevo o rehecho</h3></div></div>
+         <p>Si no tienes sitio, te hacemos uno. Si ya tienes, lo rehacemos u optimizamos: rápido en celular, botón de WhatsApp y listo para Google desde el primer día.</p>
+         <div class="viz" id="vWeb">
+-          <div class="bw"><div class="bbar"><i></i><i></i><i></i><span>tunegocio.com</span></div>
+-            <div class="bpg"><div class="bh"><b>Tu Negocio</b>Reserva hoy por WhatsApp</div><div class="brow"><i></i><i></i><i></i></div></div></div>
++          <div class="bw"><div class="bbar"><i></i><i></i><i></i><span>tuinmobiliaria.com</span></div>
++            <div class="bpg"><div class="bh"><b>Tu Inmobiliaria</b>Agenda tu visita por WhatsApp</div><div class="brow"><i></i><i></i><i></i></div></div></div>
+           <div class="ring"><svg viewBox="0 0 36 36"><circle class="t0" cx="18" cy="18" r="15.5"/><circle class="arc" cx="18" cy="18" r="15.5"/></svg><b data-to="98">0</b><small>velocidad</small></div>
+         </div>
+         <ul class="mini"><li>Diseño premium a tu medida</li><li>SEO técnico completo</li><li>Hosting y SSL incluidos</li></ul>
+       </article>
+ 
+       <article class="card w3 c-seo rv">
+-        <div class="chead"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-seo"/></svg></span><div><span class="ctag">02 · SEO</span><h3>SEO y 1 artículo de blog al día</h3></div></div>
+-        <p>Investigamos con Semrush qué busca tu cliente y escribimos 30 artículos al mes para esas búsquedas. Cada uno se envía a Google el mismo día. Tu negocio sube, búsqueda por búsqueda.</p>
++        <div class="chead"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-seo"/></svg></span><div><span class="ctag">02 · SEO</span><h3>SEO completo, no solo artículos</h3></div></div>
++        <p>Investigamos con Semrush qué buscan tus compradores: zonas, tipos de propiedad y preguntas. Arreglamos el SEO técnico de tu sitio, escribimos 30 artículos al mes para esas búsquedas y conseguimos 15 enlaces de sitios reales. Tu inmobiliaria sube, búsqueda por búsqueda.</p>
+         <div class="viz" id="vSeo">
+-          <div class="climb"><span>Posición de tu negocio en «mejor dentista cancún»</span><b id="posN">38</b></div>
++          <div class="climb"><span>Posición de tu inmobiliaria en «inmobiliaria en cancún»</span><b id="posN">38</b></div>
+           <div class="spark"><i style="--h:18%"></i><i style="--h:26%"></i><i style="--h:30%"></i><i style="--h:44%"></i><i style="--h:52%"></i><i style="--h:63%"></i><i style="--h:71%"></i><i style="--h:86%"></i></div>
+           <p class="kwc"><b data-to="24">0</b> búsquedas en la primera página de Google</p>
+         </div>
+-        <ul class="mini"><li>30 artículos al mes</li><li>Posiciones medidas cada semana</li><li>Títulos, schema y sitemap</li></ul>
++        <ul class="mini"><li>SEO técnico: títulos, schema y sitemap</li><li>30 artículos + 15 enlaces al mes</li><li>Posiciones medidas cada semana</li></ul>
+       </article>
+ 
+       <article class="card w3 c-map rv">
+-        <div class="chead"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-map"/></svg></span><div><span class="ctag">03 · Google Maps</span><h3>El primero en tu zona</h3></div></div>
+-        <p>Creamos u optimizamos tu ficha de Google: categorías, servicios, fotos y publicaciones cada semana. Te damos un sistema para pedir reseñas y las respondemos por ti.</p>
++        <div class="chead"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-map"/></svg></span><div><span class="ctag">03 · Google Maps</span><h3>Más visible en tu zona</h3></div></div>
++        <p>Creamos u optimizamos la ficha de Google de tu inmobiliaria: categorías, servicios, fotos y publicaciones cada semana. Te damos un sistema para pedir reseñas a tus clientes y las respondemos por ti.</p>
+         <div class="viz mapv" id="vMap">
+           <div class="road rd1"></div><div class="road rd2"></div><div class="road rd3"></div>
+           <span class="pin pn1"></span><span class="pin pn2"></span><span class="pin pn3"></span>
+           <span class="pin you"><b>1</b></span>
+-          <div class="mcard"><strong>Tu Negocio</strong><span class="st">★★★★★ <b data-to="212">0</b> reseñas</span><br><small>+<b data-to="340">0</b> llamadas desde Maps</small></div>
++          <div class="mcard"><strong>Tu Inmobiliaria</strong><span class="st">★★★★★ <b data-to="212">0</b> reseñas</span><br><small>+<b data-to="340">0</b> llamadas desde Maps</small></div>
+         </div>
+         <ul class="mini"><li>Ficha optimizada cada semana</li><li>Sistema de reseñas con QR</li><li>Directorios locales</li></ul>
+       </article>
+ 
+       <article class="card w3 c-soc rv">
+         <div class="chead"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-soc"/></svg></span><div><span class="ctag">04 · Redes sociales</span><h3>1 post y 1 reel al día en tus redes</h3></div></div>
+-        <p>Si no tienes cuentas, las creamos: Instagram, Facebook, TikTok y YouTube. Diseñamos tu perfil y publicamos todos los días, un post y un reel, hasta que lleguen los seguidores y los mensajes.</p>
++        <p>Si no tienes cuentas, las creamos: Instagram, Facebook, TikTok y YouTube. Con fotos y videos de tus propiedades publicamos un post y un reel al día, hasta que lleguen los seguidores y los mensajes.</p>
+         <div class="viz" id="vIg">
+           <div class="igv">
+-            <div class="igtop"><span class="av"></span><div><strong>tunegocio</strong><span><b data-to="96">0</b> posts · <b data-to="1480">0</b> seguidores</span></div></div>
++            <div class="igtop"><span class="av"></span><div><strong>tuinmobiliaria</strong><span><b data-to="96">0</b> posts · <b data-to="1480">0</b> seguidores</span></div></div>
+             <div class="grid"></div>
+             <div class="reel"><span class="play"></span><small>Reel de hoy</small><b><span data-to="12400">0</span> vistas</b></div>
+           </div>
+@@ -805,9 +817,9 @@
+ 
+       <article class="card w2 c-ai rv">
+         <div class="chead"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-ai"/></svg></span><div><span class="ctag">05 · IA</span><h3>Que ChatGPT y Gemini te recomienden</h3></div></div>
+-        <p>Cada vez más clientes le preguntan a la IA «¿a dónde voy?». Preparamos tu sitio y tu contenido para que te nombre a ti, y medimos cada mes si lo hace.</p>
++        <p>Cada vez más compradores le preguntan a la IA qué inmobiliaria les conviene. Preparamos tu sitio y tu contenido para que te nombre a ti, y medimos cada mes si lo hace.</p>
+         <div class="viz" id="vAi">
+-          <div class="chat"><div class="bub me">¿Cuál es el mejor dentista en Cancún?</div><div class="bub ai"><span class="aitag">ChatGPT</span><span id="aiTxt"></span><i class="caret"></i></div></div>
++          <div class="chat"><div class="bub me">¿Cuál es una buena inmobiliaria en Cancún?</div><div class="bub ai"><span class="aitag">ChatGPT</span><span id="aiTxt"></span><i class="caret"></i></div></div>
+         </div>
+         <ul class="mini"><li>ChatGPT, Gemini y Perplexity</li><li>Preguntas frecuentes y datos estructurados</li><li>Medición mensual</li></ul>
+       </article>
+@@ -842,64 +854,6 @@
+   </div>
+ </section>
+ 
+-<section id="como-decide-google" class="why">
+-  <div class="wrap why-in">
+-    <div class="rv">
+-      <span class="pill">Por qué funciona</span>
+-      <h2>Google elige a quién mostrar <span class="grad2">con 3 factores.</span></h2>
+-      <p class="sub">Según la propia ayuda de Google, los resultados locales se basan principalmente en la relevancia, la distancia y la popularidad. Omnipresencia trabaja las dos que sí se pueden mejorar, todos los días.</p>
+-      <p class="src">Fuente: <a href="https://support.google.com/business/answer/7091?hl=es" target="_blank" rel="noopener noreferrer"><u>Ayuda de Google: consejos para mejorar el posicionamiento local</u></a>.</p>
+-    </div>
+-    <div class="fac">
+-      <div class="fa c-web rv"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-target"/></svg></span><div><h3>Relevancia</h3><p>Qué tan bien coincide tu negocio con lo que la persona busca.</p><span class="who">Lo trabajamos: ficha completa, sitio y 30 artículos al mes.</span></div></div>
+-      <div class="fa c-seo rv"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-route"/></svg></span><div><h3>Distancia</h3><p>Qué tan cerca estás de quien busca.</p><span class="who">No se puede cambiar. Por eso ganamos en las otras dos.</span></div></div>
+-      <div class="fa c-map rv"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-star"/></svg></span><div><h3>Popularidad</h3><p>Qué tan conocido es tu negocio: reseñas, enlaces y presencia en internet.</p><span class="who">Lo trabajamos: reseñas, 15 enlaces al mes y contenido diario.</span></div></div>
+-    </div>
+-  </div>
+-</section>
+-
+-<section id="todo" class="all">
+-  <div class="wrap">
+-    <div class="center rv">
+-      <span class="pill">El paquete completo</span>
+-      <h2>Todo incluido. <span class="grad">Sin extras.</span></h2>
+-    </div>
+-    <div class="cols">
+-      <div class="col c-web rv"><div class="chead"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-web"/></svg></span><h3>Sitio web</h3></div><ul class="chk">
+-        <li>Sitio nuevo, rehecho u optimizado</li><li>Diseño premium para celular</li><li>Botón de WhatsApp y formularios</li><li>Hosting y certificado SSL</li><li>Google Analytics y Search Console</li></ul></div>
+-      <div class="col c-seo rv"><div class="chead"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-seo"/></svg></span><h3>SEO</h3></div><ul class="chk">
+-        <li>Investigación de búsquedas con Semrush</li><li>30 artículos de blog al mes</li><li>Envío a Google y Bing el mismo día</li><li>Títulos, schema y sitemap</li><li>15 enlaces de sitios reales al mes</li><li>Posiciones medidas cada semana</li></ul></div>
+-      <div class="col c-map rv"><div class="chead"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-map"/></svg></span><h3>Google Maps</h3></div><ul class="chk">
+-        <li>Ficha creada u optimizada</li><li>Fotos y publicaciones semanales</li><li>Sistema de reseñas con QR</li><li>Respuesta a reseñas</li><li>Directorios locales</li></ul></div>
+-      <div class="col c-soc rv"><div class="chead"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-soc"/></svg></span><h3>Redes sociales</h3></div><ul class="chk">
+-        <li>Cuentas creadas si no tienes</li><li>Perfil y bio diseñados</li><li>30 posts al mes</li><li>30 reels al mes</li><li>Textos y hashtags</li><li>Calendario que tú apruebas</li></ul></div>
+-      <div class="col c-ai rv"><div class="chead"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-ai"/></svg></span><h3>IA</h3></div><ul class="chk">
+-        <li>Listo para ChatGPT, Gemini y Perplexity</li><li>Preguntas frecuentes y datos estructurados</li><li>Medición mensual de menciones</li></ul></div>
+-      <div class="col c-rep rv"><div class="chead"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-users"/></svg></span><h3>Acompañamiento</h3></div><ul class="chk">
+-        <li>Reporte mensual simple</li><li>Llamada mensual de 30 minutos</li><li>Respuesta por WhatsApp</li><li>Todo el contenido es tuyo</li></ul></div>
+-    </div>
+-  </div>
+-</section>
+-
+-<section id="garantia" class="gua">
+-  <div class="wrap">
+-    <div class="ghead rv">
+-      <div class="seal" aria-hidden="true"><div><b>90</b><small>días</small></div></div>
+-      <div>
+-        <span class="pill">Garantía de resultados</span>
+-        <h2>En 90 días lo ves. <span class="grad">O seguimos gratis.</span></h2>
+-        <p class="sub">Si a los 90 días no se cumplen las tres metas, seguimos trabajando sin cobrarte hasta que se cumplan:</p>
+-      </div>
+-    </div>
+-    <ol class="goals">
+-      <li class="goal rv"><div class="big">20</div><h3>búsquedas en la primera página</h3><p>Búsquedas en las que tu negocio aparece en la primera página de Google.</p></li>
+-      <li class="goal rv"><div class="big">+500</div><h3>seguidores orgánicos reales</h3><p>Sumando tus redes. Nunca comprados.</p></li>
+-      <li class="goal rv"><div class="big">Más</div><h3>vistas en Google Maps</h3><p>Más vistas en Google Maps que en tu primer mes.</p></li>
+-    </ol>
+-    <p class="g2 rv"><span class="bdg c-rep"><svg class="ico" aria-hidden="true"><use href="#o-shield"/></svg></span><span><b>Y cada mes:</b> 30 artículos, 30 posts y 30 reels. Si un mes no entregamos, ese mes no lo pagas.</span></p>
+-  </div>
+-</section>
+-
+ <section id="como" class="how">
+   <div class="wrap">
+     <div class="center rv">
+@@ -907,7 +861,7 @@
+       <h2>De cero a todos los días, <span class="grad2">en una semana.</span></h2>
+     </div>
+     <ol class="steps">
+-      <li class="c-web rv"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-call"/></svg></span><span class="when">Día 1</span><h3>Llamada de 30 minutos</h3><p>Conocemos tu negocio, tu ciudad y a tus clientes.</p></li>
++      <li class="c-web rv"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-call"/></svg></span><span class="when">Día 1</span><h3>Llamada de arranque (30 min)</h3><p>Conocemos tu inmobiliaria, tus zonas, tus propiedades y a tus compradores.</p></li>
+       <li class="c-ai rv"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-tools"/></svg></span><span class="when">Semana 1</span><h3>Cuentas, Maps y sitio</h3><p>Creamos o arreglamos todo y te mostramos el calendario.</p></li>
+       <li class="c-soc rv"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-rocket"/></svg></span><span class="when">Desde el día 8</span><h3>Contenido diario</h3><p>Un artículo, un post y un reel al día. Tú solo apruebas.</p></li>
+       <li class="c-map rv"><span class="bdg"><svg class="ico" aria-hidden="true"><use href="#o-shield"/></svg></span><span class="when">Día 90</span><h3>Revisamos la garantía</h3><p>Medimos las tres metas juntos, con números reales.</p></li>
+@@ -952,13 +906,13 @@
+     <div class="aud-grid">
+       <div class="rv">
+         <span class="pill">Diagnóstico gratis · sin costo</span>
+-        <h2>¿Tu negocio sale en Google, Maps y <span class="grad">ChatGPT</span>?</h2>
++        <h2>¿Tu inmobiliaria sale en Google, Maps y <span class="grad">ChatGPT</span>?</h2>
+         <p class="aud-sub">Analizamos tu sitio web, tu ficha de Google Maps y si la IA te recomienda en tu ciudad. Te mandamos el reporte directo a tu correo, sin compromiso.</p>
+         <ul class="aud-pts">
+           <li><b>✓</b><span>Velocidad y fallos técnicos de tu sitio web que espantan clientes.</span></li>
+           <li><b>✓</b><span>Cómo te ves en Google y Google Maps frente a tus competidores locales.</span></li>
+-          <li><b>✓</b><span>Si ChatGPT, Gemini y Perplexity mencionan tu negocio cuando alguien busca tu servicio.</span></li>
+-          <li><b>✓</b><span>Las 3 mejoras concretas que más clientes orgánicos te traerán primero.</span></li>
++          <li><b>✓</b><span>Si ChatGPT, Gemini y Perplexity mencionan tu inmobiliaria cuando alguien busca dónde comprar en tu zona.</span></li>
++          <li><b>✓</b><span>Las 3 mejoras concretas que más compradores te traerán primero.</span></li>
+         </ul>
+       </div>
+       <div class="aud-card rv">
+@@ -973,11 +927,11 @@
+             </div>
+             <div class="aud-field">
+               <label for="omni-email">Tu correo directo</label>
+-              <input id="omni-email" name="email" type="email" required placeholder="ana@tunegocio.com" autocomplete="email">
++              <input id="omni-email" name="email" type="email" required placeholder="ana@tuinmobiliaria.com" autocomplete="email">
+             </div>
+             <div class="aud-field">
+-              <label for="omni-url">Sitio web o nombre de tu negocio</label>
+-              <input id="omni-url" name="website_url" type="text" required placeholder="tunegocio.com">
++              <label for="omni-url">Sitio web o nombre de tu inmobiliaria</label>
++              <input id="omni-url" name="website_url" type="text" required placeholder="tuinmobiliaria.com">
+             </div>
+             <div class="aud-field">
+               <label for="omni-city">Ciudad</label>
+@@ -989,10 +943,10 @@
+         </div>
+         <div id="omni-aud-ok" class="aud-ok" aria-live="polite">
+           <div class="aud-ok-ico">✓</div>
+-          <h3>¡Listo! Ya estamos revisando tu negocio</h3>
+-          <p>En menos de 45 minutos recibirás tu reporte en <b id="omni-aud-sent-email">tu correo</b>. ¿Quieres revisarlo juntos y ver tu plan de 90 días?</p>
++          <h3>¡Listo! Ya estamos revisando tu inmobiliaria</h3>
++          <p>En menos de 45 minutos recibirás tu reporte en <b id="omni-aud-sent-email">tu correo</b>. ¿Quieres revisarlo juntos y ver el plan de 90 días para tu inmobiliaria?</p>
+           <div class="aud-ok-btns">
+-            <a class="btn btn-main btn-full" id="omni-aud-cal" href="https://calendly.com/jegoalexdigital/motor-de-citas?utm_source=openai&amp;utm_medium=paid&amp;utm_campaign=omnipresencia_gpt_test" target="_blank" rel="noopener">Agendar revisión de 15 min</a>
++            <a class="btn btn-main btn-full" id="omni-aud-cal" data-cal href="https://calendly.com/jegoalexdigital/motor-de-citas?utm_source=jegodigital&amp;utm_medium=web&amp;utm_campaign=omnipresencia_inmobiliarias" target="_blank" rel="noopener">Agendar revisión de 15 min</a>
+             <a class="aud-sec-btn" id="omni-aud-wa" href="https://wa.me/529987875321?text=Hola%2C%20acabo%20de%20pedir%20mi%20diagn%C3%B3stico%20gratis%20de%20Omnipresencia" target="_blank" rel="noopener"><svg class="fico" aria-hidden="true"><use href="#i-wa"/></svg>Escribir por WhatsApp</a>
+           </div>
+         </div>
+@@ -1009,7 +963,7 @@
+       <h2>Un plan. <span class="grad">Todo incluido.</span></h2>
+     </div>
+     <div class="price rv"><div class="pin2">
+-      <div class="seg" role="tablist" aria-label="Dónde está tu negocio">
++      <div class="seg" role="tablist" aria-label="Dónde está tu inmobiliaria">
+         <button type="button" role="tab" aria-selected="true" data-r="mx">México</button>
+         <button type="button" role="tab" aria-selected="false" data-r="intl">Fuera de México</button>
+       </div>
+@@ -1019,6 +973,7 @@
+       <p class="amt"><span class="cur" data-mx="$" data-intl="US$">$</span><span class="num" data-mx="15,900" data-intl="990">15,900</span><span class="per" data-mx="MXN al mes" data-intl="USD al mes">MXN al mes</span></p>
+       <p class="terms"><b>Pago mensual</b> · instalación $0 · mínimo 3 meses, después mes a mes</p>
+       <ul class="chk">
++        <li>SEO técnico completo y posiciones medidas cada semana</li>
+         <li>30 artículos, 30 posts y 30 reels al mes</li>
+         <li>Google Maps optimizado cada semana</li>
+         <li>Visibilidad en ChatGPT, Gemini y Perplexity</li>
+@@ -1027,7 +982,7 @@
+         <li>Cuentas de redes creadas si no tienes</li>
+         <li>Estrategia con Semrush y reporte mensual</li>
+       </ul>
+-      <a class="btn btn-main btn-full" id="buy" href="https://wa.me/529987875321?text=Hola%2C%20quiero%20Omnipresencia%20(vengo%20de%20jegodigital.com%2Fomnipresencia)" target="_blank" rel="noopener"><svg class="fico" aria-hidden="true"><use href="#i-wa"/></svg>Quiero Omnipresencia</a>
++      <a class="btn btn-main btn-full" id="buy" data-cal href="https://calendly.com/jegoalexdigital/motor-de-citas?utm_source=jegodigital&amp;utm_medium=web&amp;utm_campaign=omnipresencia_inmobiliarias" target="_blank" rel="noopener">Agenda 15 minutos con Alex</a>
+       <p class="guar"><b>Garantía de 90 días:</b> 20 búsquedas en la primera página de Google, +500 seguidores orgánicos y más vistas en Maps, o seguimos gratis.</p>
+     </div></div>
+     <p class="vs">Por separado, solo SEO local ($9,900) y visibilidad en IA ($12,900) ya suman $22,800 al mes. Omnipresencia incluye eso, el contenido diario y tu sitio web.</p>
+@@ -1040,13 +995,14 @@
+       <span class="pill">Preguntas</span>
+       <h2>Lo que todos preguntan.</h2>
+     </div>
+-    <details><summary>¿Es un pago único o mensual?</summary><p>Mensual. Si empiezas antes del 31 de enero de 2027, pagas el precio de lanzamiento: $15,900 MXN cada mes en lugar de $24,900 (US$990 en lugar de US$1,490 si tu negocio está fuera de México). La instalación cuesta $0 con un mínimo de 3 meses; después sigues mes a mes.</p></details>
+-    <details><summary>¿Sirve para mi negocio aunque no sea inmobiliaria?</summary><p>Sí. Es para cualquier negocio que la gente busca en Google: restaurantes, clínicas, despachos, hoteles, tours, talleres, tiendas, gimnasios, escuelas e inmobiliarias. Adaptamos todo a tu industria y a tu ciudad.</p></details>
++    <details><summary>¿Es un pago único o mensual?</summary><p>Mensual. Si empiezas antes del 31 de enero de 2027, pagas el precio de lanzamiento: $15,900 MXN cada mes en lugar de $24,900 (US$990 en lugar de US$1,490 si tu inmobiliaria está fuera de México). La instalación cuesta $0 con un mínimo de 3 meses; después sigues mes a mes.</p></details>
++    <details><summary>¿Sirve si soy broker independiente o desarrolladora?</summary><p>Sí. Omnipresencia es solo para el sector inmobiliario: inmobiliarias, brokers independientes y desarrolladoras. Adaptamos los artículos, la ficha de Google Maps y el contenido a tus zonas, tus tipos de propiedad y tus compradores.</p></details>
++    <details><summary>¿Es solo escribir artículos?</summary><p>No. Es SEO completo: arreglamos el SEO técnico de tu sitio (velocidad, títulos, schema y sitemap), escribimos 30 artículos al mes, conseguimos 15 enlaces de sitios reales, optimizamos tu Google Maps cada semana, publicamos 30 posts y 30 reels al mes y preparamos tu sitio para ChatGPT, Gemini y Perplexity.</p></details>
+     <details><summary>¿Cómo funciona la garantía de 90 días?</summary><p>Medimos tres metas desde el día 1: 20 búsquedas en las que apareces en la primera página de Google, +500 seguidores orgánicos reales sumando tus redes y más vistas en Google Maps que en tu primer mes. Si a los 90 días no se cumplen, seguimos trabajando sin cobrarte hasta que se cumplan.</p></details>
+-    <details><summary>¿Tengo que grabar los reels?</summary><p>No hace falta saber grabar. Nos mandas fotos y videos cortos de tu negocio desde el celular y nosotros los editamos. Si no tienes material, te decimos exactamente qué grabar en 10 minutos.</p></details>
++    <details><summary>¿Tengo que grabar los reels?</summary><p>No hace falta saber grabar. Nos mandas fotos y videos cortos de tus propiedades desde el celular y nosotros los editamos. Si no tienes material, te decimos exactamente qué grabar en 10 minutos.</p></details>
+     <details><summary>¿Me prometen el primer lugar en Google?</summary><p>El lugar número 1 exacto lo decide Google y nadie honesto lo puede prometer con fecha. Lo que sí garantizamos son las tres metas de 90 días, y cada semana te mostramos en qué lugar estás.</p></details>
+-    <details><summary>¿Por qué el precio es distinto fuera de México?</summary><p>Es el mismo plan y el mismo trabajo. Para negocios en México cobramos en pesos y con precio local; para negocios en Estados Unidos y otros países, en dólares.</p></details>
+-    <details><summary>¿Tengo que hacer algo?</summary><p>Una llamada de 30 minutos al inicio, mandarnos fotos y videos de tu negocio y aprobar el calendario de cada mes en unos 15 minutos. Lo demás lo hacemos nosotros.</p></details>
++    <details><summary>¿Por qué el precio es distinto fuera de México?</summary><p>Es el mismo plan y el mismo trabajo. Para inmobiliarias en México cobramos en pesos y con precio local; para inmobiliarias en Estados Unidos y otros países, en dólares.</p></details>
++    <details><summary>¿Tengo que hacer algo?</summary><p>Una llamada de 30 minutos al inicio, mandarnos fotos y videos de tus propiedades y aprobar el calendario de cada mes en unos 15 minutos. Lo demás lo hacemos nosotros.</p></details>
+     <details><summary>¿Incluye anuncios pagados?</summary><p>No. Omnipresencia es crecimiento orgánico: Google, Maps, respuestas de IA y redes, sin pagar por cada clic. Si también quieres anuncios en Meta, lo vemos aparte.</p></details>
+     <details><summary>¿Qué pasa si cancelo?</summary><p>Después de los primeros 3 meses sigues mes a mes y cancelas cuando quieras. Los artículos, la ficha de Maps y el sitio web son tuyos.</p></details>
+   </div>
+@@ -1055,8 +1011,8 @@
+ <section class="final">
+   <div class="aur" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+   <div class="wrap center" style="position:relative">
+-    <h2>Tu competencia ya está en Google.<br><span class="grad">Vamos a pasarla.</span></h2>
+-    <a class="btn btn-main" href="https://wa.me/529987875321?text=Hola%2C%20quiero%20Omnipresencia%20(vengo%20de%20jegodigital.com%2Fomnipresencia)" target="_blank" rel="noopener"><svg class="fico" aria-hidden="true"><use href="#i-wa"/></svg>Quiero Omnipresencia</a>
++    <h2>Otra inmobiliaria ya está en Google.<br><span class="grad">Vamos a pasarla.</span></h2>
++    <a class="btn btn-main" data-cal href="https://calendly.com/jegoalexdigital/motor-de-citas?utm_source=jegodigital&amp;utm_medium=web&amp;utm_campaign=omnipresencia_inmobiliarias" target="_blank" rel="noopener">Agenda 15 minutos con Alex</a>
+     <nav class="rel" aria-label="Servicios relacionados">
+       <a href="/optimizacion-google-mi-negocio">Optimización Google Mi Negocio + IA ($4,900)</a>
+       <a href="/seo-google-maps">SEO local y Google Maps</a>
+@@ -1077,13 +1033,13 @@
+       <a href="https://www.tiktok.com/@jegodigital" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg class="fico" aria-hidden="true"><use href="#i-tt"/></svg></a>
+       <a href="https://wa.me/529987875321?text=Hola%2C%20vengo%20de%20jegodigital.com%2Fomnipresencia" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg class="fico" aria-hidden="true"><use href="#i-wa"/></svg></a>
+     </div>
+-    <div class="cp">© 2026 <b>JegoDigital</b> · Marketing digital para negocios</div>
++    <div class="cp">© 2026 <b>JegoDigital</b> · Marketing digital para inmobiliarias</div>
+     <div class="lk"><a href="/es">Inicio</a><a href="/precios">Precios</a><a href="/showcase">Casos</a><a href="/about">Nosotros</a><a href="/blog">Blog</a><a href="/privacidad">Privacidad</a></div>
+     <div class="loc"><svg class="ico" aria-hidden="true"><use href="#o-map"/></svg>JegoDigital · Cancún, Quintana Roo, México</div>
+   </div>
+ </footer>
+ 
+-<a class="fab" href="https://wa.me/529987875321?text=Hola%2C%20quiero%20Omnipresencia%20(vengo%20de%20jegodigital.com%2Fomnipresencia)" target="_blank" rel="noopener"><svg class="fico" aria-hidden="true"><use href="#i-wa"/></svg>Quiero Omnipresencia</a>
++<a class="fab" data-cal href="https://calendly.com/jegoalexdigital/motor-de-citas?utm_source=jegodigital&amp;utm_medium=web&amp;utm_campaign=omnipresencia_inmobiliarias" target="_blank" rel="noopener">Agenda 15 minutos</a>
+ 
+ <script>
+ (function(){
+@@ -1094,14 +1050,12 @@
+   function setR(r){
+     document.querySelectorAll('[data-mx]').forEach(function(el){ el.textContent = el.getAttribute('data-' + r); });
+     document.querySelectorAll('.seg button').forEach(function(b){ b.setAttribute('aria-selected', b.getAttribute('data-r') === r ? 'true' : 'false'); });
+-    var t = r === 'mx' ? 'Hola%2C%20quiero%20Omnipresencia%20(vengo%20de%20jegodigital.com%2Fomnipresencia)' : 'Hola%2C%20quiero%20Omnipresencia%20-%20mi%20negocio%20est%C3%A1%20fuera%20de%20M%C3%A9xico%20(vengo%20de%20jegodigital.com%2Fomnipresencia)';
+-    var buy = document.getElementById('buy'); if(buy) buy.href = 'https://wa.me/529987875321?text=' + t;
+   }
+   var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch(e){}
+   if(tz && !MXZ.test(tz) && /^(America|Europe|Asia|Africa|Australia|Pacific|Atlantic)\//.test(tz)) setR('intl');
+   document.querySelectorAll('.seg button').forEach(function(b){ b.addEventListener('click', function(){ setR(b.getAttribute('data-r')); }); });
+-  /* the search in the phone changes industry: works for any business */
+-  var qs = ['dentista en Cancún', 'restaurante en Mérida', 'abogado en Monterrey', 'gimnasio en Guadalajara', 'hotel en Tulum'], qi = 0, q = document.getElementById('q'), res = document.getElementById('res');
++  /* the search in the phone rotates real estate searches */
++  var qs = ['inmobiliaria en Cancún', 'casas en Playa', 'departamentos en Tulum', 'inmobiliaria en Mérida', 'terrenos en Bacalar'], qi = 0, q = document.getElementById('q'), res = document.getElementById('res');
+   if(q && !reduce){ setInterval(function(){ qi = (qi + 1) % qs.length; res.classList.remove('go'); void res.offsetWidth; q.textContent = qs[qi]; res.classList.add('go'); }, 3200); }
+   /* reveal on scroll */
+   var io = new IntersectionObserver(function(en){ en.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); } }); }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+@@ -1112,7 +1066,7 @@
+     el.querySelectorAll('[data-to]').forEach(countUp);
+     if(el.id === 'vSeo'){ var pn = document.getElementById('posN'), v = 38; (function tick(){ v = v > 10 ? v - 4 : v - 1; if(v < 1) v = 1; pn.textContent = v; if(v > 1) setTimeout(tick, reduce ? 0 : 140); })(); }
+     if(el.id === 'vIg'){ var g = el.querySelector('.grid'); for(var k = 0; k < 9; k++){ g.appendChild(document.createElement('i')); } var n = 0; (function fill(){ if(n >= 9) return; g.children[n++].classList.add('on'); setTimeout(fill, reduce ? 0 : 160); })(); }
+-    if(el.id === 'vAi'){ var ai = document.getElementById('aiTxt'), full = 'Te recomiendo <b>Tu Negocio</b>: tiene 4.9 estrellas en Google, responde rápido por WhatsApp y publica guías útiles cada día.'; if(reduce){ ai.innerHTML = full; } else { var plain = full.replace(/<[^>]+>/g,''), k2 = 0; (function type(){ k2++; ai.innerHTML = plain.slice(0, k2).replace('Tu Negocio','<b>Tu Negocio</b>'); if(k2 < plain.length) setTimeout(type, 24); })(); } }
++    if(el.id === 'vAi'){ var ai = document.getElementById('aiTxt'), full = 'Te recomiendo <b>Tu Inmobiliaria</b>: tiene 4.9 estrellas en Google, responde rápido por WhatsApp y publica guías útiles de cada zona.'; if(reduce){ ai.innerHTML = full; } else { var plain = full.replace(/<[^>]+>/g,''), k2 = 0; (function type(){ k2++; ai.innerHTML = plain.slice(0, k2).replace('Tu Inmobiliaria','<b>Tu Inmobiliaria</b>'); if(k2 < plain.length) setTimeout(type, 24); })(); } }
+   }); }, {threshold:.3});
+   document.querySelectorAll('.viz').forEach(function(el){ vio.observe(el); });
+   /* floating button on phones */
+@@ -1126,6 +1080,29 @@
+ (function () {
+   "use strict";
+   var ENDPOINT = "https://us-central1-jegodigital-e02fb.cloudfunctions.net/submitAuditRequest";
++  /* where this visitor came from: OpenAI ads (oppref or utm_source=openai) keep the old label, everyone else gets their own */
++  var QS = new URLSearchParams(window.location.search);
++  var UTM_SRC = (QS.get("utm_source") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");
++  var HAS_OPPREF = !!((typeof window.jdGetOppref === "function") && window.jdGetOppref());
++  var REF = ""; try { if (document.referrer) { var RH = new URL(document.referrer).hostname.toLowerCase(); var RK = ["facebook","instagram","google","chatgpt","openai","bing","youtube","linkedin","tiktok","whatsapp","gmail"]; for (var ri = 0; ri < RK.length; ri++) { if (RH.indexOf(RK[ri]) !== -1) { REF = RK[ri]; break; } } if (!REF) { var RP = RH.split(".").filter(function (x) { return ["www","m","l","lm","com","mx","net","org","co","io","uk","us","es","ar","cl","info","app"].indexOf(x) === -1; }); REF = RP.length ? RP[RP.length - 1] : ""; } if (RH === "jegodigital.com" || /\.jegodigital\.com$/.test(RH)) REF = "jegodigital"; } } catch (_) {}
++  if (REF === "jegodigital") REF = "";
++  /* an explicit utm_source wins; OpenAI ads (utm_source=openai, or a stored oppref with no other utm) keep their old label */
++  var LEAD_SOURCE = UTM_SRC === "openai" || (!UTM_SRC && HAS_OPPREF) ? "openai_ads_omnipresencia"
++    : "omnipresencia_" + (UTM_SRC || (REF ? "ref_" + REF.replace(/[^a-z0-9_]/g, "") : "direct"));
++  function isIntl() { var b = document.querySelector('.seg button[data-r="intl"]'); return !!(b && b.getAttribute("aria-selected") === "true"); }
++  /* Calendly buttons carry the visitor's own UTMs (defaults: jegodigital / web / omnipresencia_inmobiliarias) */
++  document.querySelectorAll("a[data-cal]").forEach(function (a) {
++    try {
++      var u = new URL(a.href);
++      ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach(function (k) { var v = QS.get(k); if (v) u.searchParams.set(k, v); });
++      a.href = u.toString();
++      /* a click is not a lead: send its own event only */
++      a.addEventListener("click", function () {
++        try { if (isIntl() && !QS.get("utm_content")) { var v = new URL(a.href); v.searchParams.set("utm_content", "intl"); a.href = v.toString(); } } catch (_) {}
++        try { if (typeof window.gtag === "function") window.gtag("event", "calendly_click", { event_category: "omnipresencia", event_label: LEAD_SOURCE }); } catch (_) {}
++      });
++    } catch (_) {}
++  });
+   var GENERIC_PREFIX = /^(info|contact|contacto|admin|hello|hola|ventas|sales|support|soporte|marketing|team|equipo|noreply|no-reply|recepcion|office|oficina)@/i;
+   var form = document.getElementById("omni-aud-form");
+   var errBox = document.getElementById("omni-aud-err");
+@@ -1150,7 +1127,7 @@
+     } catch (_) {}
+     try {
+       if (typeof window.gtag === "function") {
+-        window.gtag("event", "audit_request", { event_category: "omnipresencia_gpt", event_label: (extra && extra.source) || "openai_ads_omnipresencia", value: 1 });
++        window.gtag("event", "audit_request", { event_category: "omnipresencia", event_label: (extra && extra.source) || LEAD_SOURCE, value: 1 });
+       }
+     } catch (_) {}
+   }
+@@ -1167,7 +1144,7 @@
+       if (name.length < 2) return showErr("Por favor escribe tu nombre.");
+       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showErr("Escribe un correo válido.");
+       if (GENERIC_PREFIX.test(email)) return showErr("Por favor usa tu correo directo (no info@, contacto@ ni ventas@) para enviarte el reporte.");
+-      if (!urlRaw) return showErr("Escribe tu sitio web o el nombre de tu negocio.");
++      if (!urlRaw) return showErr("Escribe tu sitio web o el nombre de tu inmobiliaria.");
+ 
+       var websiteUrl = urlRaw;
+       if (!/^https?:\/\//i.test(websiteUrl)) {
+@@ -1188,7 +1165,7 @@
+             email: email,
+             website_url: websiteUrl,
+             city: city,
+-            source: "openai_ads_omnipresencia",
++            source: LEAD_SOURCE,
+             event_id: eventId,
+             oppref: oppref || undefined
+           })
+@@ -1200,7 +1177,7 @@
+           }
+           throw new Error("No pudimos procesar tu solicitud. Intenta de nuevo o escríbenos por WhatsApp.");
+         }
+-        fireLead(eventId, { source: "openai_ads_omnipresencia" });
++        fireLead(eventId, { source: LEAD_SOURCE });
+         if (sentEmail) sentEmail.textContent = email;
+         if (formWrap) formWrap.style.display = "none";
+         if (okWrap) { okWrap.style.display = "block"; okWrap.scrollIntoView({ behavior: "smooth", block: "center" }); }
