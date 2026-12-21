@@ -1,6 +1,6 @@
 # /omnipresencia: real estate only (proposal, NOT deployed)
 
-Date: 2026-12-20 · Status: draft for Alex's approval · Nothing on the live site was changed.
+Date: 2026-12-20 · Status: **Alex approved the deploy on 2026-12-21** («Deploy new page»). It must run from the Mac (main, Firebase). Not live until the deploy session verifies it.
 
 ## Decision behind it
 - Alex 2026-12-20: Omnipresencia is for **real estate only** (agencies, brokers, developers).
@@ -14,7 +14,7 @@ Date: 2026-12-20 · Status: draft for Alex's approval · Nothing on the live sit
 
 ## What changed
 1. **Hero.** Kicker «Omnipresencia · solo para inmobiliarias, brokers y desarrolladoras». H1 «Tu inmobiliaria en la primera página de Google para 20 búsquedas de tu zona en 90 días. O seguimos gratis.» Price line «$15,900 MXN/mes · instalación $0 · mínimo 3 meses · precio de lanzamiento hasta el 31 de enero» (switches to US$990 for visitors outside Mexico). One button: «Agenda 15 minutos con Alex» → Calendly. Bullets lead with full SEO, Maps, posts/reels, web + ChatGPT.
-2. **Real estate wording everywhere.** All dentist, restaurant and «tu negocio» examples became real estate ones (rotating searches: inmobiliaria en Cancún, casas en Playa del Carmen, departamentos en Tulum, inmobiliaria en Mérida, terrenos en Bacalar). Title, meta, OG and JSON-LD audience updated. The FAQ «¿Sirve aunque no sea inmobiliaria?» became «¿Sirve si soy broker independiente o desarrolladora?». New FAQ «¿Es solo escribir artículos?» answers no: full SEO.
+2. **Real estate wording everywhere.** All dentist, restaurant and «tu negocio» examples became real estate ones (rotating searches: inmobiliaria en Cancún, casas en Playa, departamentos en Tulum, inmobiliaria en Mérida, terrenos en Bacalar). Title, meta, OG and JSON-LD audience updated. The FAQ «¿Sirve aunque no sea inmobiliaria?» became «¿Sirve si soy broker independiente o desarrolladora?». New FAQ «¿Es solo escribir artículos?» answers no: full SEO.
 3. **One action.** Every «Quiero Omnipresencia» WhatsApp button (hero, price box, final, floating) → Calendly. WhatsApp stays as a ghost button in the nav and inside the post-form success box. `setR()` no longer rewrites the price button to WhatsApp.
 4. **Less repetition.** Removed «Google elige con 3 factores», the duplicate «Todo incluido» list and the 4-tile glance strip. The guarantee section moved up, right after the hero. Mobile went from 26.9 to about 22.7 screens.
 5. **Honesty.** The share-image text no longer says «aparece primero». «#1 en tu zona» / «El primero en tu zona» → «Más visible en tu zona». Every animated card is tagged «Ejemplo», and the hero phone says «Ejemplo ilustrativo».
@@ -24,7 +24,7 @@ Date: 2026-12-20 · Status: draft for Alex's approval · Nothing on the live sit
    - The form's `source` is no longer hard-coded `openai_ads_omnipresencia`. OpenAI-ad visitors (`utm_source=openai`, or a stored oppref with no other UTM) keep that label. Everyone else gets `omnipresencia_<utm_source>`, `omnipresencia_ref_<site>` (facebook, instagram, google, chatgpt… mapped by name, so `l.facebook.com` → `ref_facebook`) or `omnipresencia_direct`.
 
 ## Before deploying (deploy session on the Mac, per DEPLOY.md)
-- [ ] **Alex's word to deploy.** A push to production is his call.
+- [x] **Alex's word to deploy:** given 2026-12-21, for this page only (Firebase Hosting). It does not cover function changes, Calendly or ads.
 - [ ] Diff the local source of `/omnipresencia` against the live HTML above. If the local file changed after 2026-12-20 15:26 GMT, re-apply these changes on top of it; don't overwrite it.
 - [ ] Check that `submitAuditRequest` accepts the new `source` values (anything besides `openai_ads_omnipresencia`). Its code isn't in this repo.
 - [ ] Check whether the ChatGPT-ads test (`omnipresencia_gpt_test`, OpenAI pixel on the page) targets non–real estate businesses. If it does, ship this as a new URL so the test isn't broken.
