@@ -1,6 +1,6 @@
 # /omnipresencia: real estate only (proposal, NOT deployed)
 
-Date: 2026-12-20 · Status: **Alex approved the deploy on 2026-12-21** («Deploy new page»). It must run from the Mac (main, Firebase). Not live until the deploy session verifies it.
+Date: 2026-12-20 · Status: **LIVE since 2026-12-21 04:34 GMT at https://jegodigital.com/seo-para-inmobiliarias** (deployed by another session, verified from the cloud 08:57 GMT: HTTP 200, H1 ok, 5 Calendly buttons carry UTMs, no page errors). The old /omnipresencia page is unchanged except its canonical, which now points to the new URL.
 
 ## Decision behind it
 - Alex 2026-12-20: Omnipresencia is for **real estate only** (agencies, brokers, developers).
