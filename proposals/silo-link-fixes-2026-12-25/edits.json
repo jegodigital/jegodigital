@@ -1,0 +1,242 @@
+[
+ {
+  "page": "/omnipresencia",
+  "why": "Page counts as itself again",
+  "find": "<link rel=\"canonical\" href=\"https://jegodigital.com/seo-para-inmobiliarias\">",
+  "replace": "<link rel=\"canonical\" href=\"https://jegodigital.com/omnipresencia\">"
+ },
+ {
+  "page": "/omnipresencia",
+  "why": "SEO in title",
+  "find": "<title>Omnipresencia: Paquetes de Marketing Digital | JegoDigital</title>",
+  "replace": "<title>Paquetes de SEO y Marketing Digital | JegoDigital</title>"
+ },
+ {
+  "page": "/omnipresencia",
+  "why": "SEO in description",
+  "find": "<meta name=\"description\" content=\"Paquetes de marketing digital en uno: sitio web, SEO, Google Maps, 1 artículo, 1 post y 1 reel al día. Garantía de resultados en 90 días.\">",
+  "replace": "<meta name=\"description\" content=\"Omnipresencia: SEO y marketing digital en un solo paquete. Sitio web, Google Maps, 1 artículo, 1 post y 1 reel al día. Garantía de resultados en 90 días.\">"
+ },
+ {
+  "page": "/omnipresencia",
+  "why": "SEO in share title",
+  "find": "<meta property=\"og:title\" content=\"Omnipresencia: Paquetes de Marketing Digital | JegoDigital\">",
+  "replace": "<meta property=\"og:title\" content=\"Paquetes de SEO y Marketing Digital | JegoDigital\">"
+ },
+ {
+  "page": "/omnipresencia",
+  "why": "SEO in share title",
+  "find": "<meta name=\"twitter:title\" content=\"Omnipresencia: Paquetes de Marketing Digital | JegoDigital\">",
+  "replace": "<meta name=\"twitter:title\" content=\"Paquetes de SEO y Marketing Digital | JegoDigital\">"
+ },
+ {
+  "page": "/omnipresencia",
+  "why": "SEO in headline",
+  "find": "<span class=\"jd-kw\">paquetes de marketing digital</span>",
+  "replace": "<span class=\"jd-kw\">paquetes de SEO y marketing digital</span>"
+ },
+ {
+  "page": "/omnipresencia",
+  "why": "SEO in schema",
+  "find": "\"alternateName\": \"Paquete de marketing digital todo incluido\"",
+  "replace": "\"alternateName\": \"Paquete de SEO y marketing digital todo incluido\""
+ },
+ {
+  "page": "/omnipresencia",
+  "why": "SEO in schema",
+  "find": "\"serviceType\": \"Paquete de marketing digital: SEO local,",
+  "replace": "\"serviceType\": \"Paquete de SEO y marketing digital: SEO local,"
+ },
+ {
+  "page": "/omnipresencia",
+  "why": "Link down to its guide and posts",
+  "find": "      <a href=\"/precios\">Todos los precios</a>\n      <a href=\"/blog\">Blog</a>\n    </nav>",
+  "replace": "      <a href=\"/precios\">Todos los precios</a>\n      <a href=\"/blog/agencia-de-marketing-digital-precios-mexico-2026\">Cuánto cobra una agencia de marketing digital</a>\n      <a href=\"/blog/asesoria-en-marketing-digital-mexico-2026\">Asesoría en marketing digital</a>\n      <a href=\"/blog/beneficios-del-marketing-digital-mexico-2026\">Beneficios del marketing digital</a>\n      <a href=\"/seo-para-inmobiliarias\">SEO para inmobiliarias</a>\n      <a href=\"/blog\">Blog</a>\n    </nav>"
+ },
+ {
+  "page": "/blog/agencia-de-marketing-digital-precios-mexico-2026",
+  "why": "Descriptive link text to /omnipresencia",
+  "find": "Nuestro paquete completo se llama <a href=\"/omnipresencia\">Omnipresencia</a>:",
+  "replace": "Nuestro <a href=\"/omnipresencia\">paquete de SEO y marketing digital</a> se llama Omnipresencia:"
+ },
+ {
+  "page": "/blog/automatizacion-citas-inmobiliarias-whatsapp-calendly-mexico-2026",
+  "why": "Link up to WhatsApp page",
+  "find": "para que el equipo no pierda control.</p>",
+  "replace": "para que el equipo no pierda control. Nuestro <a href=\"/agente-whatsapp\">agente de WhatsApp con IA para inmobiliarias</a> cubre las tres primeras: responde, califica y agenda en tu calendario.</p>"
+ },
+ {
+  "page": "/blog/agente-ia-ventas-inmobiliarias-mexico-2026",
+  "why": "Link up to WhatsApp page",
+  "find": "mas leads calificados, mas citas y mejor seguimiento.</p>",
+  "replace": "mas leads calificados, mas citas y mejor seguimiento. Mira como funciona nuestro <a href=\"/agente-whatsapp\">agente de WhatsApp con IA para inmobiliarias</a>.</p>"
+ },
+ {
+  "page": "/blog/ia-para-inmobiliarias-mexico",
+  "why": "Link up to WhatsApp page",
+  "find": "Quien domina la automatización de WhatsApp tiene una ventaja avasalladora.</p>",
+  "replace": "Quien domina la automatización de WhatsApp tiene una ventaja avasalladora. Mira cómo lo resuelve nuestro <a href=\"/agente-whatsapp\">agente de WhatsApp con IA para inmobiliarias</a>.</p>"
+ },
+ {
+  "page": "/blog/automatizacion-ventas-inmobiliarias-mexico",
+  "why": "Link up to WhatsApp page",
+  "find": "                        de WhatsApp Business</a>.</p>",
+  "replace": "                        de WhatsApp Business</a>. Si prefieres no armarlo tú, así funciona nuestro <a href=\"/agente-whatsapp\">agente de WhatsApp con IA para inmobiliarias</a>.</p>"
+ },
+ {
+  "page": "/blog",
+  "why": "Five WhatsApp posts were missing from the index",
+  "find": "                        <li><a href=\"/blog/seo-local-desarrollos-inmobiliarios-preventa-mexico-2026\" class=\"text-gray-300 hover:text-[#C5A059] transition-colors\">SEO local para desarrollos inmobiliarios en preventa</a></li>",
+  "replace": "                        <li><a href=\"/blog/seo-local-desarrollos-inmobiliarios-preventa-mexico-2026\" class=\"text-gray-300 hover:text-[#C5A059] transition-colors\">SEO local para desarrollos inmobiliarios en preventa</a></li>\n                        <li><a href=\"/blog/whatsapp-ia-inmobiliarias-mexico-2026\" class=\"text-gray-300 hover:text-[#C5A059] transition-colors\">WhatsApp IA para inmobiliarias</a></li>\n                        <li><a href=\"/blog/velocidad-respuesta-leads-inmobiliarios-mexico-2026\" class=\"text-gray-300 hover:text-[#C5A059] transition-colors\">Velocidad de respuesta a leads inmobiliarios</a></li>\n                        <li><a href=\"/blog/seguimiento-leads-inmobiliarios-whatsapp-crm-2026\" class=\"text-gray-300 hover:text-[#C5A059] transition-colors\">Seguimiento de leads por WhatsApp y CRM</a></li>\n                        <li><a href=\"/blog/automatizacion-citas-inmobiliarias-whatsapp-calendly-mexico-2026\" class=\"text-gray-300 hover:text-[#C5A059] transition-colors\">Citas inmobiliarias con WhatsApp y Calendly</a></li>\n                        <li><a href=\"/blog/agente-ia-ventas-inmobiliarias-mexico-2026\" class=\"text-gray-300 hover:text-[#C5A059] transition-colors\">Agente IA para ventas inmobiliarias</a></li>"
+ },
+ {
+  "page": "/blog/como-aparecer-google-maps-inmobiliaria-mexico",
+  "why": "Link up to Google Mi Negocio page",
+  "find": "Google Maps es la respuesta matemáticamente correcta.</p>",
+  "replace": "Google Maps es la respuesta matemáticamente correcta. Si prefieres que optimicemos tu ficha, así funciona nuestra <a href=\"/optimizacion-google-mi-negocio\">optimización de Google Mi Negocio en 7 días</a>.</p>"
+ },
+ {
+  "page": "/blog/google-business-profile-inmobiliarias-mexico-2026",
+  "why": "Link up to Google Mi Negocio page",
+  "find": "La pregunta es cuantos prospectos calificados llegaron y que paso despues.</p>",
+  "replace": "La pregunta es cuantos prospectos calificados llegaron y que paso despues. Si quieres que dejemos tu ficha lista, mira nuestra <a href=\"/optimizacion-google-mi-negocio\">optimizacion de Google Mi Negocio en 7 dias</a>.</p>"
+ },
+ {
+  "page": "/blog/captura-leads-inmobiliarias-2026",
+  "why": "Link up to leads page",
+  "find": "En este artículo te mostramos 7 estrategias probadas que generan leads calificados consistentemente.</p>",
+  "replace": "En este artículo te mostramos 7 estrategias probadas que generan leads calificados consistentemente. Si prefieres recibirlos directo en tu WhatsApp, también puedes <a href=\"/real-estate-leads\" style=\"color:#C5A059;text-decoration:underline\">comprar leads inmobiliarios</a>.</p>"
+ },
+ {
+  "page": "/blog/capturar-leads-inmobiliaria-24-7-ia",
+  "why": "Link up to leads page",
+  "find": "cada formulario completado dispara una conversación automática en WhatsApp en segundos.</p>",
+  "replace": "cada formulario completado dispara una conversación automática en WhatsApp en segundos. ¿Todavía no tienes campañas? Las hacemos por ti: así funcionan nuestros <a href=\"/real-estate-leads\">leads inmobiliarios con Meta Ads</a>.</p>"
+ },
+ {
+  "page": "/blog/generacion-prospectos-inmobiliarios-cancun",
+  "why": "Link up to leads page",
+  "find": "crecientes, sin construir un activo digital propio.</p>",
+  "replace": "crecientes, sin construir un activo digital propio. Otra opción es recibir <a href=\"/real-estate-leads\">leads inmobiliarios en tu WhatsApp</a> desde campañas de Meta Ads.</p>"
+ },
+ {
+  "page": "/blog/landing-page-inmobiliaria-mexico-2026",
+  "why": "Link up to leads page",
+  "find": "<p>Una inmobiliaria sin landing page está perdiendo leads incluso cuando el tráfico es alto.</p>",
+  "replace": "<p>Una inmobiliaria sin landing page está perdiendo leads incluso cuando el tráfico es alto. Y si lo que te falta son leads, mira cómo funcionan nuestros <a href=\"/real-estate-leads\">leads inmobiliarios con Meta Ads</a>.</p>"
+ },
+ {
+  "page": "/real-estate-leads",
+  "why": "Link down to its guide",
+  "find": "<h2>Guías relacionadas</h2><ul><li><a href=\"/blog/como-conseguir-citas-con-compradores-inmobiliaria\">Cómo conseguir citas con compradores para tu inmobiliaria</a></li><li><a href=\"/blog/filtrar-leads-meta-ads-inmobiliarias-whatsapp-crm-2026\">Cómo filtrar los leads de Meta Ads</a></li></ul>",
+  "replace": "<h2>Guías relacionadas</h2><ul><li><a href=\"/blog/como-conseguir-citas-con-compradores-inmobiliaria\">Cómo conseguir citas con compradores para tu inmobiliaria</a></li><li><a href=\"/blog/filtrar-leads-meta-ads-inmobiliarias-whatsapp-crm-2026\">Cómo filtrar los leads de Meta Ads</a></li><li><a href=\"/blog/captura-leads-inmobiliarias-2026\">Captura de leads inmobiliarios: 7 estrategias</a></li></ul>"
+ },
+ {
+  "page": "/motor-de-citas",
+  "why": "Link down to its guide and two posts",
+  "find": "<h2>Guías relacionadas</h2><ul><li><a href=\"/blog/como-conseguir-citas-con-compradores-inmobiliaria\">Cómo conseguir citas con compradores para tu inmobiliaria</a></li><li><a href=\"/blog/costo-por-lead-inmobiliario-meta-ads-mexico-2026\">Costo por lead inmobiliario en México: cifras reales</a></li></ul>",
+  "replace": "<h2>Guías relacionadas</h2><ul><li><a href=\"/blog/como-conseguir-citas-con-compradores-inmobiliaria\">Cómo conseguir citas con compradores para tu inmobiliaria</a></li><li><a href=\"/blog/costo-por-lead-inmobiliario-meta-ads-mexico-2026\">Costo por lead inmobiliario en México: cifras reales</a></li><li><a href=\"/blog/publicidad-inmobiliaria-mexico-2026\">Publicidad inmobiliaria: 10 ideas con ejemplos y costos</a></li><li><a href=\"/blog/costo-de-anuncios-en-facebook-mexico-2026\">Cuánto cuestan los anuncios en Facebook en México</a></li><li><a href=\"/blog/retargeting-inmobiliario-meta-ads-whatsapp-2026\">Retargeting inmobiliario con Meta Ads</a></li></ul>"
+ },
+ {
+  "page": "/blog/agencia-seo-en-cancun",
+  "why": "Link up to SEO page",
+  "find": "SEO + AEO para Inmobiliarias en Cancún</a></td>\n          </tr>\n        </tbody>\n      </table>\n    </div>",
+  "replace": "SEO + AEO para Inmobiliarias en Cancún</a></td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <p>¿Vendes propiedades fuera de Cancún? Mira nuestro <a href=\"/seo-para-inmobiliarias\">SEO para inmobiliarias</a>.</p>"
+ },
+ {
+  "page": "/blog/seo-local-desarrollos-inmobiliarios-preventa-mexico-2026",
+  "why": "Link up to SEO page",
+  "find": "y <a href=\"/blog/landing-page-inmobiliaria-mexico-2026\">landing pages inmobiliarias</a>.</p>",
+  "replace": "y <a href=\"/blog/landing-page-inmobiliaria-mexico-2026\">landing pages inmobiliarias</a>. Si quieres que lo hagamos por ti, este es nuestro servicio de <a href=\"/seo-para-inmobiliarias\">SEO para inmobiliarias y desarrolladoras</a>.</p>"
+ },
+ {
+  "page": "/blog/herramientas-visibilidad-ia-inmobiliarias",
+  "why": "Link up to SEO page",
+  "find": "y cómo lo trabajamos en <a href=\"/blog/agencia-seo-en-cancun\">SEO y AEO para inmobiliarias</a>.</p>",
+  "replace": "y cómo lo trabajamos en <a href=\"/blog/agencia-seo-en-cancun\">nuestra guía de SEO en Cancún</a>. Si prefieres que lo hagamos por ti, está incluido en nuestro <a href=\"/seo-para-inmobiliarias\">servicio de SEO para inmobiliarias</a>.</p>"
+ },
+ {
+  "page": "/blog/aeo-para-inmobiliarias-mexico-2026",
+  "why": "Link up to SEO page",
+  "find": "encuentre una respuesta confiable y tenga una salida clara hacia una conversacion calificada.</p>",
+  "replace": "encuentre una respuesta confiable y tenga una salida clara hacia una conversacion calificada. Ese trabajo es parte de nuestro <a href=\"/seo-para-inmobiliarias\">servicio de SEO para inmobiliarias</a>.</p>"
+ },
+ {
+  "page": "/blog/geo-para-inmobiliarias-mexico",
+  "why": "Link up to SEO page",
+  "find": "el primer paso es entender las diferencias entre SEO, AEO y GEO.</p>",
+  "replace": "el primer paso es entender las diferencias entre SEO, AEO y GEO. Si prefieres que trabajemos el GEO por ti, mira nuestro <a href=\"/seo-para-inmobiliarias\">servicio de SEO para inmobiliarias</a>.</p>"
+ },
+ {
+  "page": "/blog/chatgpt-marketing-inmobiliario-2026",
+  "why": "Link up to SEO page",
+  "find": "Las inmobiliarias que abandonan en el mes 2 nunca ven los resultados exponenciales del mes 5+.</p>",
+  "replace": "Las inmobiliarias que abandonan en el mes 2 nunca ven los resultados exponenciales del mes 5+. Conoce nuestro <a href=\"/seo-para-inmobiliarias\">servicio de SEO para inmobiliarias</a>.</p>"
+ },
+ {
+  "page": "/seo-cancun",
+  "why": "Link up to SEO page",
+  "find": "            <p><a href=\"/blog/agencia-seo-en-cancun\">Leer guia</a></p>\n          </article>\n        </div>",
+  "replace": "            <p><a href=\"/blog/agencia-seo-en-cancun\">Leer guia</a></p>\n          </article>\n          <article class=\"card\">\n            <h3>SEO para inmobiliarias en Mexico</h3>\n            <p>El servicio completo para cualquier ciudad: Google, Maps, contenido diario y preparacion para ChatGPT.</p>\n            <p><a href=\"/seo-para-inmobiliarias\">Ver SEO para inmobiliarias</a></p>\n          </article>\n        </div>"
+ },
+ {
+  "page": "/es",
+  "why": "SEO in the offer card, plus link to the real estate version",
+  "find": "<p>Que te encuentren primero en Google, Maps, ChatGPT y redes. Para cualquier negocio, un solo plan.</p>",
+  "replace": "<p>SEO y marketing digital para que te encuentren primero en Google, Maps, ChatGPT y redes. Para cualquier negocio, un solo plan. ¿Vendes propiedades? Mira <a href=\"/seo-para-inmobiliarias\" style=\"color:#C5A059;text-decoration:underline\">SEO para inmobiliarias</a>.</p>"
+ },
+ {
+  "page": "/es",
+  "why": "Link to Google Mi Negocio page",
+  "find": "<p>Aparece primero en Google Maps y en la búsqueda local, justo donde tus compradores ya están buscando.</p>",
+  "replace": "<p>Aparece primero en Google Maps y en la búsqueda local, justo donde tus compradores ya están buscando. ¿Prefieres un arreglo rápido? <a href=\"/optimizacion-google-mi-negocio\" style=\"color:#C5A059;text-decoration:underline\">Optimización de Google Mi Negocio en 7 días</a>.</p>"
+ },
+ {
+  "page": "/precios",
+  "why": "Link to SEO page",
+  "find": "Optimización Google Mi Negocio + IA en 7 días ($4,900 pago único)</a></p>",
+  "replace": "Optimización Google Mi Negocio + IA en 7 días ($4,900 pago único)</a></p>\n              <p style=\"margin-top:6px;font-size:.86rem;opacity:.82\">¿Vendes propiedades? <a href=\"/seo-para-inmobiliarias\" style=\"color:var(--gold,#C5A059);text-decoration:underline\">SEO para inmobiliarias: la versión para tu sector</a></p>"
+ },
+ {
+  "page": "/blog/crm-inmobiliario-mexico-2026",
+  "why": "Link up to CRM page",
+  "find": "y seguimiento en WhatsApp, un CRM conecta todo.</p>",
+  "replace": "y seguimiento en WhatsApp, un CRM conecta todo. Así funciona nuestro <a href=\"/crm-inmobiliario-mexico\">CRM para inmobiliarias en México</a>.</p>"
+ },
+ {
+  "page": "/video-inmobiliario-cancun",
+  "why": "Link up to the video page",
+  "find": "WhatsApp y CRM, el video se vuelve un activo de ventas, no solo contenido.</div>",
+  "replace": "WhatsApp y CRM, el video se vuelve un activo de ventas, no solo contenido. ¿Tu propiedad esta en otra ciudad? Tambien hacemos <a href=\"/property-videos\" style=\"color:#C5A059;text-decoration:underline\">videos de propiedades con IA</a> a partir de tus fotos.</div>"
+ },
+ {
+  "page": "/seo-para-inmobiliarias",
+  "why": "FAQ no longer contradicts /omnipresencia (schema)",
+  "find": "\"text\": \"Sí. Omnipresencia es solo para el sector inmobiliario: inmobiliarias,",
+  "replace": "\"text\": \"Sí. Esta versión de Omnipresencia es para el sector inmobiliario: inmobiliarias,"
+ },
+ {
+  "page": "/seo-para-inmobiliarias",
+  "why": "FAQ no longer contradicts /omnipresencia (visible)",
+  "find": "<p>Sí. Omnipresencia es solo para el sector inmobiliario: inmobiliarias,",
+  "replace": "<p>Sí. Esta versión de Omnipresencia es para el sector inmobiliario: inmobiliarias,"
+ },
+ {
+  "page": "/seo-para-inmobiliarias",
+  "why": "Schema tells the two pages apart",
+  "find": "\"alternateName\": \"Paquete de marketing digital todo incluido\"",
+  "replace": "\"alternateName\": \"SEO para inmobiliarias\""
+ },
+ {
+  "page": "/seo-para-inmobiliarias",
+  "why": "Link to the version for other businesses",
+  "find": "      <a href=\"/precios\">Todos los precios</a>\n      <a href=\"/blog\">Blog</a>",
+  "replace": "      <a href=\"/precios\">Todos los precios</a>\n      <a href=\"/omnipresencia\">Paquetes de SEO para otros negocios</a>\n      <a href=\"/blog\">Blog</a>"
+ },
+ {
+  "page": "/es",
+  "why": "Old link had the same text as the new one",
+  "find": "<a href=\"/seo-cancun\">SEO para inmobiliarias</a>",
+  "replace": "<a href=\"/seo-cancun\">SEO en Cancún</a>"
+ }
+]
