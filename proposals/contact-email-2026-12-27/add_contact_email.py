@@ -51,7 +51,11 @@ def patch(html):
     if not spots:
         raise ValueError("no <footer> or </body>")
     at = spots[-1].start()
-    html = html[:at] + band(lang) + html[at:]
+    block = band(lang)
+    if "scroll-world.js" in html:
+        # That script leaves an invisible fixed layer (z-index 20) that swallows taps.
+        block = block.replace("z-index:2;", "z-index:21;")
+    html = html[:at] + block + html[at:]
     _, _, subject, label = TEXT[lang]
     link = (f'<a href="mailto:{EMAIL}?subject={subject}" class="jgo-drawer-link" '
             f'{both(3, ": " + EMAIL)}>'
