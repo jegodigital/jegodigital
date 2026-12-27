@@ -1,8 +1,11 @@
 # Semrush On Page SEO fixes, 2026-12-27
 
-Source: Semrush export of 2026-12-27 (232 rows, 63 ideas, 10 pages). **Not live yet.** Deploy needs Alex's word and the Mac.
+Source: Semrush export of 2026-12-27 (232 rows, 63 ideas, 10 pages). **Not live yet.** Alex approved publishing these 7 page edits on 2026-12-27 (cloud session chat). The approval covers this version only, not backlinks or anything else. The deploy must run on the Mac.
 
 ## Deploy (Mac session)
+0. Stay on `main`. Do not check out or merge this branch; copy only this folder to a temporary place:
+   `git fetch origin claude/relaxed-feynman-o57eno && mkdir -p /tmp/semrush && git archive FETCH_HEAD proposals/semrush-on-page-2026-12-27 | tar -x -C /tmp/semrush`
+   Before deploying, confirm the local site folder matches live, so no other session's unfinished work goes out with it.
 1. Find the folder Firebase Hosting serves (`public` in `firebase.json`).
 2. `python3 apply.py <folder>` checks only. If any page changed since 27 Dec, it stops and names the text.
 3. `python3 apply.py <folder> --write` applies. Originals are saved in `~/semrush-backups/`, outside the site.
