@@ -12,7 +12,7 @@ import pathlib
 import re
 import sys
 
-EMAIL = "contact@jegodigital.com"
+EMAIL = "info@jegodigital.com"  # contact@ was not delivering on 2026-12-28; switch once a test arrives
 OLD_GMAIL = "jegoalexdigital@gmail.com"
 MARK = "jd-contact-email:v1"
 TEXT = {
